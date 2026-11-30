@@ -1,1 +1,1 @@
-export const embeddedReleaseId = 'release-3b5f771c26b7fae9' as const;
+export const embeddedReleaseId = 'release-448f7129a79f2cd6' as const;
