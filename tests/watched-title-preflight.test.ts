@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import path from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
@@ -17,7 +18,7 @@ import { resolveWatchedTitle } from '../src/domain/watched-title-preflight.ts';
 
 const read = (name: string): unknown =>
   JSON.parse(
-    readFileSync(new URL(`../content/${name}`, import.meta.url), 'utf8'),
+    readFileSync(path.join(process.cwd(), 'content', name), 'utf8'),
   );
 const taxonomy = tagTaxonomySchema.parse(read('taxonomy/tag-taxonomy.json'));
 const aliases = tagAliasesSchema.parse(read('taxonomy/tag-aliases.json'));
