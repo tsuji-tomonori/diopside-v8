@@ -63,6 +63,10 @@
       "sha256": "8652f211126f4c395bbe818e2769bf686e33f84992f189e18e71d4331723e379"
     },
     {
+      "path": "scripts/check-watched-title.ts",
+      "sha256": "80f4e2d44db23d4e9f827ae627cf0efc26c7130210b695b970ee7c1c211dbbe6"
+    },
+    {
       "path": "scripts/content-coverage.ts",
       "sha256": "d08da644ada37bd04b33f7ecdd8bbc67dbff96a85404c89ebae8ac26168853e9"
     },
@@ -299,6 +303,10 @@
       "sha256": "bc2e1c547b4992700372e37db9f092960e9b9c9f95af2f7d5892c793169dc2e1"
     },
     {
+      "path": "src/domain/watched-title-preflight.ts",
+      "sha256": "9e79e728a04e159982f5d7d64304d91c6c4dd70ce3912eb9c8d3876c44f19b21"
+    },
+    {
       "path": "src/features/collaborations/CollaborationDetailPages.test.tsx",
       "sha256": "728da07f88bcaf1035998a8dd583de5de2aaeadf4df78005d1ea2fd870bc04e3"
     },
@@ -339,16 +347,16 @@
       "sha256": "ef27fa805830fa96ef06b76ee39e0c782da63318fae0ce1a5d11349911f005de"
     },
     {
+      "path": "src/features/games/gameGenreIcons.ts",
+      "sha256": "7d19d66a8e37791a503b3690ae05f806212fe82233fd2330d208944a50b6fdd7"
+    },
+    {
       "path": "src/features/games/GameIndexPage.test.tsx",
       "sha256": "1c260bd339e0a1ad9501686db3fb0f9f77de7f21139b1d5578f0cae3cfaca823"
     },
     {
       "path": "src/features/games/GameIndexPage.tsx",
       "sha256": "e1283cdfebd97786888878d503160e3bcd6ab6e28486cf816286c556939ccd90"
-    },
-    {
-      "path": "src/features/games/gameGenreIcons.ts",
-      "sha256": "7d19d66a8e37791a503b3690ae05f806212fe82233fd2330d208944a50b6fdd7"
     },
     {
       "path": "src/features/library/DeviceLibraryPage.test.tsx",
@@ -1484,6 +1492,21 @@
       "file": "src/domain/validation.ts",
       "name": "ValidationIssue",
       "kind": "InterfaceDeclaration"
+    },
+    {
+      "file": "src/domain/watched-title-preflight.ts",
+      "name": "resolveWatchedTitle",
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "file": "src/domain/watched-title-preflight.ts",
+      "name": "WatchedTitleDictionary",
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "file": "src/domain/watched-title-preflight.ts",
+      "name": "WatchedTitleResolution",
+      "kind": "TypeAliasDeclaration"
     },
     {
       "file": "src/features/collaborations/CollaboratorDetailPage.tsx",
