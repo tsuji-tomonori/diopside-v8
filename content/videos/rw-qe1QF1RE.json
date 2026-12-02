@@ -69,6 +69,17 @@
       "reviewedAt": "2026-12-02T23:32:31Z"
     },
     {
+      "tagId": "tag-content-watchMedia-781e3109fbfa",
+      "reason": "公開タイトル、公式概要欄、全編文字起こしからイブラヒムの神視点ライブの同時視聴を確認",
+      "confidence": "高",
+      "evidenceRefs": [
+        "evidence-title",
+        "evidence-official-description",
+        "evidence-full-transcript"
+      ],
+      "reviewedAt": "2026-12-02T23:32:31Z"
+    },
+    {
       "tagId": "tag-works-watchedTitle-bad5e81be137",
       "reason": "公開概要欄の #dayz と全編文字起こしでDayZの神視点同時視聴を確認",
       "confidence": "高",
@@ -102,8 +113,8 @@
     "origin": "diopsideで作成した時刻一覧",
     "items": [
       {
-        "timestampId": "timestamp-2-17df6321",
-        "startSeconds": 2,
+        "timestampId": "timestamp-0-17df6321",
+        "startSeconds": 0,
         "label": "PC不調で本編参加を断念",
         "confidence": "高",
         "evidenceRefs": [
@@ -264,7 +275,7 @@
         ]
       }
     ],
-    "candidateHash": "591ee5ddc239d3fad4f94c26d9f044215871d8f0fdfc6465be5235a8e5f9c565",
+    "candidateHash": "ffb3bd3678d3af3b873ca9ee3bc915a2595f575fc9f97d4550ef966993c8005b",
     "inputFingerprint": "5aea68a3f1693244b15bb1d962b9f0478266f7da766ba5b7dd99bc9d36ff4317",
     "rulesVersion": "8.1.0",
     "generatedAt": "2026-12-02T23:32:31Z",
@@ -272,7 +283,7 @@
     "review": {
       "factCheck": {
         "status": "合格",
-        "candidateHash": "591ee5ddc239d3fad4f94c26d9f044215871d8f0fdfc6465be5235a8e5f9c565",
+        "candidateHash": "ffb3bd3678d3af3b873ca9ee3bc915a2595f575fc9f97d4550ef966993c8005b",
         "majorIssues": 0,
         "reviewedAt": "2026-12-02T23:32:31Z",
         "checks": {
@@ -286,7 +297,7 @@
       },
       "editorialCheck": {
         "status": "合格",
-        "candidateHash": "591ee5ddc239d3fad4f94c26d9f044215871d8f0fdfc6465be5235a8e5f9c565",
+        "candidateHash": "ffb3bd3678d3af3b873ca9ee3bc915a2595f575fc9f97d4550ef966993c8005b",
         "majorIssues": 0,
         "reviewedAt": "2026-12-02T23:32:31Z",
         "checks": {
@@ -300,7 +311,7 @@
       },
       "publicationGate": {
         "mode": "pull-request-merge",
-        "candidateHash": "591ee5ddc239d3fad4f94c26d9f044215871d8f0fdfc6465be5235a8e5f9c565",
+        "candidateHash": "ffb3bd3678d3af3b873ca9ee3bc915a2595f575fc9f97d4550ef966993c8005b",
         "pullRequest": "https://github.com/tsuji-tomonori/diopside-v8/pull/2768"
       }
     }
