@@ -268,6 +268,9 @@
 | `src/domain/validation.ts` | FunctionDeclaration | `validateSongPerformanceCatalog` |
 | `src/domain/validation.ts` | FunctionDeclaration | `validateTaxonomy` |
 | `src/domain/validation.ts` | InterfaceDeclaration | `ValidationIssue` |
+| `src/domain/watched-title-preflight.ts` | FunctionDeclaration | `resolveWatchedTitle` |
+| `src/domain/watched-title-preflight.ts` | InterfaceDeclaration | `WatchedTitleDictionary` |
+| `src/domain/watched-title-preflight.ts` | TypeAliasDeclaration | `WatchedTitleResolution` |
 | `src/features/collaborations/CollaboratorDetailPage.tsx` | FunctionDeclaration | `CollaboratorDetailPage` |
 | `src/features/collaborations/GroupDetailPage.tsx` | FunctionDeclaration | `GroupDetailPage` |
 | `src/features/detail/EmojiDensity.tsx` | FunctionDeclaration | `EmojiDensity` |
@@ -328,4 +331,4 @@
 
 ## 入力指紋
 
-machine-readableな完全一覧は `inventory.gen.json` に保存します。入力104ファイル、公開契約240件です。
+machine-readableな完全一覧は `inventory.gen.json` に保存します。入力106ファイル、公開契約243件です。

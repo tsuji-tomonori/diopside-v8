@@ -63,6 +63,10 @@
       "sha256": "8652f211126f4c395bbe818e2769bf686e33f84992f189e18e71d4331723e379"
     },
     {
+      "path": "scripts/check-watched-title.ts",
+      "sha256": "80f4e2d44db23d4e9f827ae627cf0efc26c7130210b695b970ee7c1c211dbbe6"
+    },
+    {
       "path": "scripts/content-coverage.ts",
       "sha256": "d08da644ada37bd04b33f7ecdd8bbc67dbff96a85404c89ebae8ac26168853e9"
     },
@@ -297,6 +301,10 @@
     {
       "path": "src/domain/validation.ts",
       "sha256": "bc2e1c547b4992700372e37db9f092960e9b9c9f95af2f7d5892c793169dc2e1"
+    },
+    {
+      "path": "src/domain/watched-title-preflight.ts",
+      "sha256": "9e79e728a04e159982f5d7d64304d91c6c4dd70ce3912eb9c8d3876c44f19b21"
     },
     {
       "path": "src/features/collaborations/CollaborationDetailPages.test.tsx",
@@ -1484,6 +1492,21 @@
       "file": "src/domain/validation.ts",
       "name": "ValidationIssue",
       "kind": "InterfaceDeclaration"
+    },
+    {
+      "file": "src/domain/watched-title-preflight.ts",
+      "name": "resolveWatchedTitle",
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "file": "src/domain/watched-title-preflight.ts",
+      "name": "WatchedTitleDictionary",
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "file": "src/domain/watched-title-preflight.ts",
+      "name": "WatchedTitleResolution",
+      "kind": "TypeAliasDeclaration"
     },
     {
       "file": "src/features/collaborations/CollaboratorDetailPage.tsx",

@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "taxonomyVersion": "9.9.0",
+  "taxonomyVersion": "9.10.0",
   "sourceVersion": "2.1.0",
   "aliasVersion": "8.4.0",
   "rulesVersion": "9.4.0",
-  "effectiveDate": "2026-10-04",
+  "effectiveDate": "2026-12-02",
   "compatibleCanonicalVideoTaxonomyVersions": [
     "8.6.0",
     "8.7.0",
@@ -16,7 +16,8 @@
     "9.5.0",
     "9.6.0",
     "9.7.0",
-    "9.8.0"
+    "9.8.0",
+    "9.9.0"
   ],
   "categoryCount": 7,
   "subcategoryCount": 28,
@@ -2471,6 +2472,13 @@
               "active": false,
               "inclusionCriteria": "旧検索URLの解決専用。新規付与しない",
               "exclusionCriteria": "作品名ではなくハッシュタグ・グループ・企画名のため使用しない"
+            },
+            {
+              "tagId": "tag-works-watchedTitle-bad5e81be137",
+              "canonicalName": "DayZ",
+              "active": true,
+              "inclusionCriteria": "公開情報でDayZの同時視聴であることを確認できる場合に付与する",
+              "exclusionCriteria": "単なる言及、別作品の視聴、本人のゲームプレイのみの場合には付与しない"
             },
             {
               "tagId": "tag-works-watchedTitle-d4bcb24990a7",
