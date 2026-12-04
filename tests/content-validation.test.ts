@@ -387,7 +387,7 @@ describe('タグ・動画正本と公開境界', () => {
       expect('description' in video).toBe(false);
     }
     expect(scanPublicBoundary(index)).toEqual([]);
-    expect(JSON.stringify(index)).not.toMatch(/(?:transcript|subtitles|comments|chat|authorId)/iu);
+    expect(JSON.stringify(index)).not.toMatch(/"(?:rawTranscript|transcript|subtitles?|comments?|chat|authorId|userId|posterId)"\s*:/iu);
   });
 
   it('有効な作品は紹介・掲載不能理由・ゲーム正本・楽曲正本のいずれかで確認元を持つ', () => {
